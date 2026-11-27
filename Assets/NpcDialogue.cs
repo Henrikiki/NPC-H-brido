@@ -2,6 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using System.Globalization;
+using System.Text;
 
 public sealed class NpcDialogue : MonoBehaviour
 {
@@ -33,8 +35,72 @@ public sealed class NpcDialogue : MonoBehaviour
 
     private readonly List<ChatMessage> history = new();
 
+    [Header("Missão")]
+    [SerializeField] private NpcCapsuleController npcController;
+    [SerializeField] private string[] acceptPhrases =
+    {
+        "aceito a missao", "aceito sua missao", "aceito a sua missao", "eu aceito",
+        "aceito", "vou fazer sua missao", "vou fazer a missao", "topo a missao",
+        "pode contar comigo", "estou dentro", "missao aceita", "eu topo", "combinado",
+    };
+    [SerializeField] private string[] refusePhrases =
+    {
+        "nao vou fazer sua missao", "nao vou fazer a missao", "nao vou fazer sua missão",
+        "recuso a missao", "recuso sua missao", "nao aceito", "nao quero fazer",
+        "nao vou ajudar", "nao conte comigo", "estou fora", "missao recusada", "nao topo",
+    };
+    [SerializeField] private UnityEvent onMissionAccepted;
+    [SerializeField] private UnityEvent onMissionRefused;
+
+    /// <summary>
+    /// Verifica se a frase do jogador aceita ou recusa a missão e
+    /// altera o estado do NpcCapsuleController. Recusa é checada primeiro
+    /// para que "nao aceito" não seja lido como "aceito".
+    /// </summary>
+    private void CheckMissionResponse(string playerText)
+    {
+        if (npcController == null || string.IsNullOrWhiteSpace(playerText)) return;
+        if (npcController.CurrentMode != NpcCapsuleController.MissionMode.SeekingPlayer) return;
+
+        string text = NormalizeText(playerText);
+
+        if (ContainsAny(text, refusePhrases))
+        {
+            npcController.OnMissionRefused();
+            onMissionRefused?.Invoke();
+        }
+        else if (ContainsAny(text, acceptPhrases))
+        {
+            npcController.OnMissionAccepted();
+            onMissionAccepted?.Invoke();
+        }
+    }
+
+    private static bool ContainsAny(string text, string[] phrases)
+    {
+        foreach (string p in phrases)
+        {
+            string n = NormalizeText(p);
+            if (n.Length > 0 && (" " + text + " ").Contains(" " + n + " ")) return true;
+        }
+        return false;
+    }
+
+    private static string NormalizeText(string input)
+    {
+        string decomposed = input.ToLowerInvariant().Normalize(NormalizationForm.FormD);
+        var sb = new StringBuilder();
+        foreach (char c in decomposed)
+        {
+            if (CharUnicodeInfo.GetUnicodeCategory(c) == UnicodeCategory.NonSpacingMark) continue;
+            sb.Append(char.IsLetterOrDigit(c) ? c : ' ');
+        }
+        return string.Join(" ", sb.ToString().Split(new[] { ' ' }, System.StringSplitOptions.RemoveEmptyEntries));
+    }
+
     public void Ask(string playerQuestion)
     {
+        CheckMissionResponse(playerQuestion);
         StartCoroutine(AskRoutine(playerQuestion));
     }
 

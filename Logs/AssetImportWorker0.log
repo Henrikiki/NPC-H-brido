@@ -1,22 +1,22 @@
-[Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.3/respin/6000.3.6f1-732c1ec89f18' branch; Version is '6000.3.6f1 (bbb010bdb8a3) revision 12300304'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'pt' Physical Memory: 16297 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-26T23:05:21Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-11-26T23:05:21.2414947Z"
+Date: 2026-11-26T23:27:20Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User" at "2026-11-26T23:27:20.4278963Z"
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10032, path: "C:/Users/User/Desktop/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              486726ecc3ac4e9aa16711e66a9e36f0
+  Session Id:              db1d85c078d64eb59104daa463151076
   Correlation Id:          27cb742b620aacc4ba30063f05566194
-  External correlation Id: 5522728541779865044
+  External correlation Id: 6445998032100167215
   Machine Id:              E3v7PPz6ov0SJgK6KqJJtgqOD9I=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User" (connect: 0.01s, validation: 0.00s, handshake: 0.13s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-notifications" at "2026-11-26T23:05:21.378117Z"
-[Licensing::Module] Licensing Background thread has ended after 0.17s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-User" (connect: 0.06s, validation: 0.25s, handshake: 0.10s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-User-notifications" at "2026-11-26T23:27:20.7807595Z"
+[Licensing::Module] Licensing Background thread has ended after 0.46s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.6f1-x86_64\Editor\Unity.exe
@@ -26,11 +26,11 @@ C:\Program Files\Unity\Hub\Editor\6000.3.6f1-x86_64\Editor\Unity.exe
 -name
 AssetImportWorker0
 -projectPath
-C:/Users/User/Downloads/LLRPG
+C:/Users/User/Documents/GitHub/NPC-H-brido
 -logFile
 Logs/AssetImportWorker0.log
 -srvPort
-55473
+55941
 -licensingIpc
 LicenseClient-User
 -job-worker-count
@@ -41,8 +41,8 @@ LicenseClient-User
 1
 -name
 AssetImport
-Successfully changed project path to: C:/Users/User/Downloads/LLRPG
-C:/Users/User/Downloads/LLRPG
+Successfully changed project path to: C:/Users/User/Documents/GitHub/NPC-H-brido
+C:/Users/User/Documents/GitHub/NPC-H-brido
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
     "memorysetup-temp-allocator-size-audio-worker=65536"
@@ -78,16 +78,16 @@ C:/Users/User/Downloads/LLRPG
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [16512]  Target information:
+Player connection [21656]  Target information:
 
-Player connection [16512]  * "[IP] 192.168.0.10 [Port] 0 [Flags] 2 [Guid] 1372033252 [EditorId] 1372033252 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21656]  * "[IP] 192.168.0.10 [Port] 0 [Flags] 2 [Guid] 267950723 [EditorId] 267950723 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [16512]  * "[IP] 26.74.81.32 [Port] 0 [Flags] 2 [Guid] 1372033252 [EditorId] 1372033252 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21656]  * "[IP] 26.74.81.32 [Port] 0 [Flags] 2 [Guid] 267950723 [EditorId] 267950723 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [16512]  * "[IP] 10.2.0.2 [Port] 0 [Flags] 2 [Guid] 1372033252 [EditorId] 1372033252 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [21656]  * "[IP] 10.2.0.2 [Port] 0 [Flags] 2 [Guid] 267950723 [EditorId] 267950723 [Version] 1048832 [Id] WindowsEditor(7,PC-SMARTGAMER22) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [16512] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [16512] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [21656] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [21656] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 1
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -99,11 +99,11 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 857.54 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 3.67 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.6f1 (bbb010bdb8a3)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.6f1-x86_64/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/User/Downloads/LLRPG/Assets
+[Subsystems] Discovering subsystems at path C:/Users/User/Documents/GitHub/NPC-H-brido/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
 Direct3D:
     Version:  Direct3D 11.0 [level 11.1]
@@ -115,46 +115,46 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1-x86_64/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1-x86_64/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.6f1-x86_64/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56960
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56588
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.6f1-x86_64/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.056303 seconds.
-- Loaded All Assemblies, in  5.110 seconds
+Registered in 0.032807 seconds.
+- Loaded All Assemblies, in  6.231 seconds
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  4.895 seconds
-Domain Reload Profiling: 9883ms
-	BeginReloadAssembly (1581ms)
+- Finished resetting the current domain, in  4.468 seconds
+Domain Reload Profiling: 10441ms
+	BeginReloadAssembly (1978ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
 		CreateAndSetChildDomain (1ms)
-	RebuildCommonClasses (728ms)
-	RebuildNativeTypeToScriptingClass (39ms)
-	initialDomainReloadingComplete (563ms)
-	LoadAllAssembliesAndSetupDomain (2072ms)
-		LoadAssemblies (1468ms)
+	RebuildCommonClasses (484ms)
+	RebuildNativeTypeToScriptingClass (188ms)
+	initialDomainReloadingComplete (1125ms)
+	LoadAllAssembliesAndSetupDomain (2198ms)
+		LoadAssemblies (1807ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (2044ms)
-			TypeCache.Refresh (2039ms)
-				TypeCache.ScanAssembly (1844ms)
+		AnalyzeDomain (2174ms)
+			TypeCache.Refresh (2150ms)
+				TypeCache.ScanAssembly (2087ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (1ms)
-	FinalizeReload (4901ms)
+	FinalizeReload (4469ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (4373ms)
+		SetupLoadedEditorAssemblies (3997ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (495ms)
-			SetLoadedEditorAssemblies (176ms)
-			BeforeProcessingInitializeOnLoad (1635ms)
-			ProcessInitializeOnLoadAttributes (1523ms)
-			ProcessInitializeOnLoadMethodAttributes (542ms)
+			InitializePlatformSupportModulesInManaged (452ms)
+			SetLoadedEditorAssemblies (26ms)
+			BeforeProcessingInitializeOnLoad (755ms)
+			ProcessInitializeOnLoadAttributes (1330ms)
+			ProcessInitializeOnLoadMethodAttributes (1432ms)
 			AfterProcessingInitializeOnLoad (0ms)
-			EditorAssembliesLoaded (1ms)
+			EditorAssembliesLoaded (2ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
 ========================================================================
@@ -168,8 +168,8 @@ Begin MonoManager ReloadAssembly
   Type: Assigned
   Expiration: Unlimited
 Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  8.160 seconds
-Refreshing native plugins compatible for Editor in 2.75 ms, found 3 plugins.
+- Loaded All Assemblies, in 12.515 seconds
+Refreshing native plugins compatible for Editor in 1.81 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -177,96 +177,102 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  4.220 seconds
-Domain Reload Profiling: 12348ms
-	BeginReloadAssembly (798ms)
+- Finished resetting the current domain, in  8.563 seconds
+Domain Reload Profiling: 21064ms
+	BeginReloadAssembly (8363ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (15ms)
+		DisableScriptedObjects (17ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (274ms)
-	RebuildCommonClasses (52ms)
-	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (229ms)
-	LoadAllAssembliesAndSetupDomain (7028ms)
-		LoadAssemblies (2424ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (842ms)
+	RebuildNativeTypeToScriptingClass (411ms)
+	initialDomainReloadingComplete (442ms)
+	LoadAllAssembliesAndSetupDomain (2443ms)
+		LoadAssemblies (9442ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (4910ms)
-			TypeCache.Refresh (4496ms)
-				TypeCache.ScanAssembly (4428ms)
-			BuildScriptInfoCaches (338ms)
-			ResolveRequiredComponents (66ms)
-	FinalizeReload (4220ms)
+		AnalyzeDomain (1212ms)
+			TypeCache.Refresh (1007ms)
+				TypeCache.ScanAssembly (960ms)
+			BuildScriptInfoCaches (160ms)
+			ResolveRequiredComponents (40ms)
+	FinalizeReload (8564ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (3056ms)
+		SetupLoadedEditorAssemblies (7224ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (69ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (851ms)
-			ProcessInitializeOnLoadAttributes (1703ms)
-			ProcessInitializeOnLoadMethodAttributes (400ms)
-			AfterProcessingInitializeOnLoad (26ms)
-			EditorAssembliesLoaded (2ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (764ms)
+			ProcessInitializeOnLoadAttributes (5374ms)
+			ProcessInitializeOnLoadMethodAttributes (950ms)
+			AfterProcessingInitializeOnLoad (128ms)
+			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (8ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.44 seconds
-Refreshing native plugins compatible for Editor in 2.06 ms, found 3 plugins.
+		AwakeInstancesAfterBackupRestoration (144ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.27 seconds
+Refreshing native plugins compatible for Editor in 2.75 ms, found 3 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 6508 unused Assets / (2.0 MB). Loaded Objects now: 7312.
-Memory consumption went from 145.3 MB to 143.3 MB.
-Total: 39.917500 ms (FindLiveObjects: 0.849500 ms CreateObjectMapping: 26.978400 ms MarkObjects: 9.315400 ms  DeleteObjects: 2.772800 ms)
+Memory consumption went from 145.1 MB to 143.2 MB.
+Total: 18.774000 ms (FindLiveObjects: 2.053500 ms CreateObjectMapping: 2.165200 ms MarkObjects: 10.627800 ms  DeleteObjects: 3.925200 ms)
 
 ========================================================================
-Received Import Request.
-  Time since last request: 1323742.796891 seconds.
-  path: Assets/PlayerCapsuleController.cs
-  artifactKey: Guid(5a891a1df02dc094a856e87bbe9381a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/PlayerCapsuleController.cs using Guid(5a891a1df02dc094a856e87bbe9381a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7266aca4e6c97cdc66475f066bde8eda') in 0.4336483 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  5.175 seconds
+Refreshing native plugins compatible for Editor in 3.02 ms, found 3 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  5.331 seconds
+Domain Reload Profiling: 10435ms
+	BeginReloadAssembly (1286ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (42ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (263ms)
+	RebuildCommonClasses (485ms)
+	RebuildNativeTypeToScriptingClass (83ms)
+	initialDomainReloadingComplete (375ms)
+	LoadAllAssembliesAndSetupDomain (2875ms)
+		LoadAssemblies (2080ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (1449ms)
+			TypeCache.Refresh (16ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (1324ms)
+			ResolveRequiredComponents (49ms)
+	FinalizeReload (5332ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (4193ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (22ms)
+			BeforeProcessingInitializeOnLoad (986ms)
+			ProcessInitializeOnLoadAttributes (2056ms)
+			ProcessInitializeOnLoadMethodAttributes (1087ms)
+			AfterProcessingInitializeOnLoad (28ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (167ms)
+Refreshing native plugins compatible for Editor in 2.74 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6504 unused Assets / (1.9 MB). Loaded Objects now: 7315.
+Memory consumption went from 145.8 MB to 143.9 MB.
+Total: 24.001500 ms (FindLiveObjects: 2.069900 ms CreateObjectMapping: 4.980000 ms MarkObjects: 11.553800 ms  DeleteObjects: 5.396600 ms)
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000036 seconds.
-  path: Assets/UI Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss
-  artifactKey: Guid(98560f4dc92bde5468007e127009a2a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/UI Toolkit/UnityThemes/UnityDefaultRuntimeTheme.tss using Guid(98560f4dc92bde5468007e127009a2a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '876ce3e37f2f3a39c7e80d468a8b05ab') in 0.3789638 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/InputSystem_Actions.inputactions
-  artifactKey: Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/InputSystem_Actions.inputactions using Guid(052faaac586de48259a63d0c4782560b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e077c9edc02c14b1ded2d649d351051c') in 0.9136903 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000028 seconds.
-  path: Assets/Settings/Mobile_RPAsset.asset
-  artifactKey: Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Settings/Mobile_RPAsset.asset using Guid(5e6cbd92db86f4b18aec3ed561671858) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '90faff73cb00507da83d2bd9ec701cee') in 0.2537183 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000019 seconds.
-  path: Assets/Readme.asset
-  artifactKey: Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Readme.asset using Guid(8105016687592461f977c054a80ce2f2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5d1ce0cb4cb7f3c38cd8104d046ff438') in 0.0746813 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/New Panel Settings.asset
-  artifactKey: Guid(88f458d5a7d48074eac32d8ede595881) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/New Panel Settings.asset using Guid(88f458d5a7d48074eac32d8ede595881) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c8276d0b8e94677678a4a197b138d21f') in 0.1067987 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 29
-
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
 AssetImportWorker is now disconnected from the server
 Process exiting
 Exiting without the bug reporter. Application will terminate with return code 0
