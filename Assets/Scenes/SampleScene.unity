@@ -626,10 +626,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OpenRouterClient
   apiUrl: https://openrouter.ai/api/v1/chat/completions
-  apiKey: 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
-  model: recursive/flint-v1.0:free
+  apiKey: 
+  model: nvidia/nemotron-3.5-super-vl:free
   maxTokens: 1000
-  temperature: 0.7
+  temperature: 0.755
 --- !u!4 &480448326
 Transform:
   m_ObjectHideFlags: 0
